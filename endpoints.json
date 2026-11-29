@@ -1,6 +1,6 @@
 {
   "schema": "dsh/bootstrap/1",
-  "updatedAt": "2026-11-29T03:01:16.222Z",
+  "updatedAt": "2026-11-29T03:02:09.847Z",
   "note": "实例的公网域名每次重启都会变（cpolar 重新签发子域）。这份文件只写地址，不含任何凭据；登录凭据走配对口令，不从清单下发。",
   "mobileOrigin": "https://1c1c8ff8.r2.cpolar.top",
   "entries": [
@@ -10,12 +10,12 @@
       "profile": "test-v1",
       "baseUrl": "https://1c1c8ff8.r2.cpolar.top",
       "port": 3080,
-      "updatedAt": "2026-11-29T03:01:16.222Z",
+      "updatedAt": "2026-11-29T03:02:09.847Z",
       "mobileOrigin": "https://1c1c8ff8.r2.cpolar.top",
       "reachable": true,
-      "checkedAt": "2026-11-29T03:01:10.246Z",
-      "probeMs": 488,
-      "nextCheckAt": "2026-11-29T03:00:58.279Z",
+      "checkedAt": "2026-11-29T03:02:07.128Z",
+      "probeMs": 588,
+      "nextCheckAt": "2026-11-29T03:32:07.128Z",
       "state": {
         "source": "reused-tunnel",
         "serving": true
@@ -28,11 +28,11 @@
       "baseUrl": "https://1c1c8ff8.r2.cpolar.top",
       "port": 3080,
       "mobileOrigin": "https://1c1c8ff8.r2.cpolar.top",
-      "updatedAt": "2026-11-29T02:30:58.935Z",
+      "updatedAt": "2026-11-29T03:02:07.716Z",
       "reachable": true,
-      "checkedAt": "2026-11-29T02:30:58.279Z",
-      "probeMs": 488,
-      "nextCheckAt": "2026-11-29T03:00:58.279Z",
+      "checkedAt": "2026-11-29T03:02:07.128Z",
+      "probeMs": 588,
+      "nextCheckAt": "2026-11-29T03:32:07.128Z",
       "state": {
         "source": "reused-tunnel",
         "serving": true
